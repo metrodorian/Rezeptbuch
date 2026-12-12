@@ -26,6 +26,7 @@ Damit du dich schnell zurechtfindest, folgt jedes Rezept demselben Muster:
 | 4 | [Beef Jerky](04_beef_jerky.md) | Rindfleisch aus dem Dörrgerät, sicher vorerhitzt |
 | 5 | [Ichiju-Sansai](05_ichiju_sansai.md) | Japanisches Frühstück: Reis, Miso-Suppe und drei Beilagen |
 | 6 | [Nudeln mit Spinat-Quark-Soße](06_nudeln_spinat_quark.md) | Cremig ohne Sahne, mit Champignons, glutenfrei |
+| 7 | [Rinderbraten mit Bratensoße](07_rinderbraten_bratensosse.md) | Rosa bei Niedertemperatur, Soße aus Röstgemüse |
 
 ## Maße und Umrechnung
 

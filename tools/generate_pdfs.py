@@ -38,6 +38,7 @@ CHAPTERS = [
     "04_beef_jerky",
     "05_ichiju_sansai",
     "06_nudeln_spinat_quark",
+    "07_rinderbraten_bratensosse",
 ]
 
 # ── gemeinsames Stylesheet (Bildschirm + Druck identisch) ─────────────────────
